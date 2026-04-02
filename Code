@@ -1,6 +1,7 @@
 /*
  * DVCBPSO: COMPREHENSIVE EXPERIMENTAL FRAMEWORK (C# Version) - FULLY OPTIMIZED
- */
+ * =============================================================
+*/
 
 using System;
 using System.Collections.Generic;
@@ -4438,24 +4439,24 @@ namespace DVCBPSOExperimentalFramework
 
             var algorithms = new Dictionary<string, BaselineAlgorithm>
             {
-                //["Greedy"] = new GreedyAlgorithm(),
+                ["Greedy"] = new GreedyAlgorithm(),
                 //  ["(1+1)EA"] = new OnePlusOneEA(mutationRate: 0.01),
                 //   ["GA"] = new GeneticAlgorithm(popSize: 30, crossoverRate: 0.8, mutationRate: 0.01),
                 //  ["SA"] = new SimulatedAnnealing(initialTemp: 10.0, coolingRate: 0.995),
-                ["TVT-BPSO"] = new TVTBPSOBaseline(useDynamicVmax: true),
-                ["BRPSO"] = new BRPSOBaseline(),
+               // ["TVT-BPSO"] = new TVTBPSOBaseline(useDynamicVmax: true),
+               // ["BRPSO"] = new BRPSOBaseline(),
                 //   ["E-BPSO"] = new EBPsoBaseline(popSize: 20, vmax: 6.0, stagnationLimit: 0),  // FIXED: Disabled aggressive early stopping for fair comparison
                 //  ["Bin_AJS"] = new BinAJSBaseline(popSize: 20),
                 //  ["SFLA-GA-M"] = new SFLAGAMBaseline(groupNum: 10, frogsPerGroup: 20, localUpdatesPerGroup: 1),
                 //    ["BDGWO"] = new BDGWOBaseline(populationSize: 20),
-                ["CTG"] = new CTGBaseline(),
+              //  ["CTG"] = new CTGBaseline(),
                 //  ["IBinCOA_RX"] = new IBinCOA_RXBaseline(),
                 //  //["CVU-BPSO"] = new CVUBPSOBaseline(useLocalSearch: true, localSearchPeriod: 1, vmax: 6.0),
-                ["CCACG"] = new CCACGBaseline(subpopSize: 20, numGroups: -1, crossoverRate: 0.9, mutationRate: 0.1, cyclesPerGroup: 5),
-                ["LSGO"] = new LSGOBaseline(popSize: 20, c: 0.2, variant: 2),  // variant 2 = LSGO-Rever (best performing)
+              //  ["CCACG"] = new CCACGBaseline(subpopSize: 20, numGroups: -1, crossoverRate: 0.9, mutationRate: 0.1, cyclesPerGroup: 5),
+               // ["LSGO"] = new LSGOBaseline(popSize: 20, c: 0.2, variant: 2),  // variant 2 = LSGO-Rever (best performing)
                                                                                //   ["OWMS-GA"] = new OWMSGABaseline(popSize: 30, crossoverRate: 0.8, mutationRate: 0.05, useOWMS: true),
                                                                                //  ["BMGO"] = new BMGOBaseline(popSize: 30, transferFunc: 0, enhanced: false),
-                ["BEMGO"] = new BMGOBaseline(popSize: 30, transferFunc: 0, enhanced: true)
+               // ["BEMGO"] = new BMGOBaseline(popSize: 30, transferFunc: 0, enhanced: true)
             };
 
             var allResults = new Dictionary<string, List<ExperimentalResult>>();
